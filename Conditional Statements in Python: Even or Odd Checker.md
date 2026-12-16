@@ -1,5 +1,6 @@
 # Conditional Statements in Python: Even or Odd Checker
-
+# NAME : T.AASHIKA THAMANA
+# REGISTER NO : 26002168
 ## 🎯 Aim
 To write a Python program to check whether the given number is **even** or **odd** using `if...else` statements.
 
