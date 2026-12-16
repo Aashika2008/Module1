@@ -1,4 +1,6 @@
 # Datatypes-Read and Print a String in Python
+# NAME : T.AASHIKA THAMANA
+# REGISTER NO : 26002168
 
 ## 🎯 Aim
 To write a Python program to read a string from the user and then print it.
